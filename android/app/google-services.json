@@ -1,0 +1,54 @@
+{
+  "project_info": {
+    "project_number": "925870781520",
+    "project_id": "lbaris-4fcb3",
+    "storage_bucket": "lbaris-4fcb3.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:925870781520:android:55b35518c9344400234d55",
+        "android_client_info": {
+          "package_name": "com.example.lbaris"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "925870781520-si194fstcktdk55efehdklv4jeojtoon.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.lbaris",
+            "certificate_hash": "4c6a0f9c855a183eb044dd54506a85b8d43886fe"
+          }
+        },
+        {
+          "client_id": "925870781520-l6v6qrre2r7ffd0ki6jqv9plqskcm9b7.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDMl7j40Dva1l2kL0dNAM1JwbTKY6oZKzs"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "925870781520-l6v6qrre2r7ffd0ki6jqv9plqskcm9b7.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "925870781520-u6vfja1ejk4rkckpnvpb4ivrrrrq0obm.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.lbaris"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
